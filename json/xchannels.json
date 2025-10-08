@@ -1,0 +1,19 @@
+{
+  "users": [
+    "@AyatsunoYuni",
+    "@Shirayukihina_",
+    "@NenekoMashiro", 
+    "@AkaneLize", 
+    "@ArahashiTabi", 
+    "@TenkoShibuki",
+    "@AokumoRin", 
+    "@HanakoNana_", 
+    "@YuzuhaRiko",
+    "@GANGZIIII"
+  ],
+  "recheckInterval": 120,
+  "output_dir": "./xspaces",
+  "log_dir": "./log",
+  "log_retention_days": 3,
+  "max_log_files": 500
+}
